@@ -1,0 +1,10 @@
+{
+  "name": "home-repo",
+  "version": "0.1.0",
+  "description": "Turn a folder of related repositories into one AI workspace: a home repo holding shared Claude Code directives, skills, plans and per-repository context, with the code repositories cloned inside it.",
+  "author": { "name": "heldercacoila", "url": "https://github.com/heldercacoila" },
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "workspace", "multi-repo", "claude-md"],
+  "homepage": "https://github.com/heldercacoila/claude-home-repo",
+  "repository": "https://github.com/heldercacoila/claude-home-repo"
+}

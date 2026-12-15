@@ -1,0 +1,12 @@
+{
+  "name": "claude-home-repo",
+  "owner": { "name": "heldercacoila", "url": "https://github.com/heldercacoila" },
+  "description": "The home-repo skill for Claude Code: one AI workspace across many repositories.",
+  "plugins": [
+    {
+      "name": "home-repo",
+      "source": "./plugins/home-repo",
+      "description": "Create or maintain a home repo: shared directives, skills, plans and context for a multi-repository project."
+    }
+  ]
+}

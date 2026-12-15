@@ -1,0 +1,3 @@
+# Repositories of this workspace, cloned by setup.ps1 and setup.sh.
+# folder | alias | remote | base branch
+{{REPO_LINES}}

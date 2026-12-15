@@ -1,0 +1,11 @@
+{
+  "env": {
+    "TRACKER_SITE_URL": "{{TRACKER_SITE_URL}}",
+    "TRACKER_DEFAULT_PROJECT": "{{TRACKER_DEFAULT_PROJECT}}"
+  },
+  "permissions": {
+    "deny": [
+{{DENY_RULES}}
+    ]
+  }
+}
