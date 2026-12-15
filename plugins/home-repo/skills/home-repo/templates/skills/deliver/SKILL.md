@@ -7,6 +7,14 @@ description: Take a piece of development work from intake to reviewed steps — 
 
 The work moves through five stages. The plan is a file kept by the [work-plan](../work-plan/SKILL.md) skill, so every stage leaves a trace there.
 
+## 0. Branch first
+
+Before the first change of a new piece of work, the plan file included, create its branch:
+
+- **In the workspace root:** branch from `main`, named as the work branch below, and keep the plan and every other workspace change for this work on it. Check: `git branch --show-current` at the root is not `main` when the plan is written.
+- **In each repository:** create the branch from its base (see [Branches](#branches)) before that repository's first change.
+- This holds however the work starts: a ticket, a brief in chat, or a conversation that turns into a task. When you notice changes already made on a base branch, move them to the new branch before going on and tell the operator.
+
 ## 1. Frame
 
 - **From a ticket:** fetch it from {{TRACKER}}, with its parent, links, comments and attachments. Its acceptance criteria are the finish line.

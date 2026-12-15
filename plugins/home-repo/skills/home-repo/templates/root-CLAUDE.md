@@ -20,6 +20,7 @@ Each folder below is a separate git repository cloned into this workspace. Run g
 ## Taking on work
 
 - A ticket, or a feature, fix or change briefed in chat, goes through the [deliver](skills/deliver/SKILL.md) skill. A question, an investigation, or a single edit the operator dictates does not.
+- Every new piece of work gets its own branch in the workspace root and in each repository it changes, before the first change, as stage 0 of the `deliver` skill says. Never write a plan or change files on the base branch.
 - Do not build, test, lint or review code that is not part of a planned step unless the operator asks.
 - {{GIT_AUTHORITY}}
 

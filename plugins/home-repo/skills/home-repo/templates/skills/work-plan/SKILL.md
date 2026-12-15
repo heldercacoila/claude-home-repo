@@ -10,6 +10,7 @@ description: Create and keep up to date the plan file of a ticket or briefed tas
 The plan lives in `docs/plans/` at the workspace root, one file per piece of work, kept after the work is done:
 
 - **Ticket:** `<KEY>-<kebab-title>.md`.
+- The plan is written on the work's branch of the workspace root, never on `main` (see the deliver skill, stage 0).
 - **Brief:** `<yyyy-mm-dd>-<kebab-title>.md`.
 
 ## Shape
