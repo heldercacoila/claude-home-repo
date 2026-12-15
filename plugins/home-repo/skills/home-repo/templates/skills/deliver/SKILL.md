@@ -53,6 +53,12 @@ A step with a failing build, a failing test, or a type error in a file it touche
 
 ## 5. Hand over
 
+- When the last step is approved, before calling the work done, review what the work made outdated and update it on the same branch:
+  - `projects/<alias>/context.md` (purpose, connections, environments, open questions now answered);
+  - the repositories' `CLAUDE.md` and the workspace's `.claude/CLAUDE.md` (commands, layout, base branches, rules);
+  - `README.md` files, skills (including the tests table above), `repos.txt` and `docs/findings.md` (entries fixed or found).
+
+  List what you updated. When unsure whether a file should change, ask the operator with `AskUserQuestion` instead of deciding.
 - Mark the step `Awaiting review` and stop.
 - Start the next step after the operator approves.
 - Requests after plan approval are handled outside the plan; the plan gets no new steps.

@@ -37,6 +37,7 @@ Each folder below is a separate git repository cloned into this workspace. Run g
 ## Decisions that outlive the change
 
 - Get the operator's agreement before changing a public API, a format another system consumes, or a database schema.
+- When the work exposes a gap or error in a directive or skill (a missing rule, a wrong command, a step that did not fit), fix it with the [write-directive](skills/write-directive/SKILL.md) skill on the work's branch, so it goes in the same pull request. Tell the operator what changed.
 - When you pick between reasonable options and later work should repeat the pick, record it with the [write-directive](skills/write-directive/SKILL.md) skill, in the same step as the code. Picks that stay inside one function do not count.
 
 ## Staying in scope
