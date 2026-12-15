@@ -61,11 +61,12 @@ What replaces each placeholder, based on the survey and the interview. When an a
 - `.claude/settings.json`: keep only the `env` keys that apply. `{{DENY_RULES}}` holds one `"Read(./<folder>/<glob>)"` and one `"Edit(./<folder>/<glob>)"` per sensitive path the analysis reports listed, comma-separated and indented 6 spaces. Remove the `permissions` block when there are none.
 - `.mcp.json`, `{{MCP_SERVER_ENTRIES}}`: the chosen entries below, comma-separated and indented 4 spaces.
   - Pin `npx` servers to the version `npm view <package> version` reports.
+  - Name each server after the project, such as `atlassian-acme`, not just `atlassian`. Claude Code keeps one OAuth sign-in per server definition, so a project-specific name lets this workspace sign in to its own account while other projects keep theirs. Use the same name in `README.md`.
 
 | Purpose | Entry |
 | --- | --- |
-| Jira / Confluence | `"atlassian": { "type": "http", "url": "https://mcp.atlassian.com/v2/mcp" }` |
-| Linear | `"linear": { "type": "http", "url": "https://mcp.linear.app/mcp" }` |
-| Figma | `"figma": { "type": "http", "url": "https://mcp.figma.com/mcp" }` |
+| Jira / Confluence | `"atlassian-<project>": { "type": "http", "url": "https://mcp.atlassian.com/v2/mcp" }` |
+| Linear | `"linear-<project>": { "type": "http", "url": "https://mcp.linear.app/mcp" }` |
+| Figma | `"figma-<project>": { "type": "http", "url": "https://mcp.figma.com/mcp" }` |
 | Browser checks | `"playwright": { "type": "stdio", "command": "npx", "args": ["-y", "@playwright/mcp@<version>", "--isolated"] }` |
 | Azure DevOps pipelines | `"azure-devops": { "type": "stdio", "command": "npx", "args": ["-y", "@azure-devops/mcp@<version>", "<organisation>", "-d", "core", "pipelines"] }` |
